@@ -9,7 +9,6 @@
 <br/>
 
 <img src="https://img.shields.io/badge/Esa_Unggul_University-Student-161b22?style=flat-square&labelColor=0d1117" />
-<img src="https://komarev.com/ghpvc/?username=dwiahmad02&color=161b22&style=flat-square&label=Profile+views" />
 
 </div>
 
